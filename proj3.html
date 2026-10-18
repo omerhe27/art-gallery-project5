@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Art Work Search</title>
+    <link rel="stylesheet" href="variables-palette-7.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <body class="search-page"></body>
+    <form method="GET" action="https://www.randyconnolly.com/tests/process.php">
+        <input type="text" name="search" placeholder="Search Titles">
+
+        <span>Subject</span>
+        <label>
+            <input type="radio" name="subject" value="1" checked> History</label>
+        <label>
+            <input type="radio" name="subject" value="2" checked> Person</label>
+        <label>
+            <input type="radio" name="subject" value="3" checked> Landscape</label>
+
+        <select name="genre">
+            <option value="0">Select Genre</option>
+            <option value="1">Baroque</option>
+            <option value="2">Renaissance</option>
+            <option value="3">Realism</option>
+        </select>
+
+        <button type="submit">Filter</button>
+        <br>
+        <select name="actions">
+            <option value="0">Bulk Actions</option>
+            <option value="1">Archive</option>
+            <option value="2">Edit</option>
+            <option value="3">Delete</option>
+            <option value="4">Collection</option>
+        </select>
+
+        <button type="button">Apply To All</button>
+        <button type="submit">Search</button>
+
+        <table>
+            <caption>Paintings</caption>
+            <thead>
+                <tr>
+                    <th scope="col"><span class="visually-hidden">Select</span></th>
+                    <th scope="col">Title</th>
+                    <th scope="col">Artist</th>
+                    <th scope="col">Year</th>
+                    <th scope="col">Genre</th>
+                    <th scope="col">Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><input type="checkbox" name="index[]" value="10"></td>
+                    <td data-label="Title"><img src="alida.jpg" alt="Portrait of Alida Christina Assink"> Portrait of Alida Christina Assink</td>
+                    <td data-label="Artist">Jan Adam Kruseman</td>
+                    <td data-label="Year">1833</td>
+                    <td data-label="Genre">Realism</td>
+                    <td data-label="Actions">
+                        <button type="button" aria-label="Edit">✏️</button>
+                        <button type="button" aria-label="Archive">📦</button>
+                        <button type="button" aria-label="Delete">🗑️</button>
+                    </td>
+                </tr>
+                <tr>
+                    <td><input type="checkbox" name="index[]" value="20"></td>
+                    <td data-label="Title"><img src="willem2.jpg" alt="Portrait of William II, King of the Netherlands"> Portrait of William II, King of the Netherlands</td>
+                    <td data-label="Artist">Jan Adam Kruseman</td>
+                    <td data-label="Year">1839</td>
+                    <td data-label="Genre">Realism</td>
+                    <td data-label="Actions">
+                        <button type="button" aria-label="Edit">✏️</button>
+                        <button type="button" aria-label="Archive">📦</button>
+                        <button type="button" aria-label="Delete">🗑️</button>
+                    </td>
+                </tr>
+                <tr>
+                    <td><input type="checkbox" name="index[]" value="30"></td>
+                    <td data-label="Title"><img src="orphanage.jpg" alt="Three girls from the Amsterdam Orphanage"> Three Girls from the Amsterdam Orphanage</td>
+                    <td data-label="Artist">Thérèse Schwartze</td>
+                    <td data-label="Year">1885</td>
+                    <td data-label="Genre">Realism</td>
+                    <td data-label="Actions">
+                        <button type="button" aria-label="Edit">✏️</button>
+                        <button type="button" aria-label="Archive">📦</button>
+                        <button type="button" aria-label="Delete">🗑️</button>
+                    </td>
+                </tr>
+                <tr>
+                    <td><input type="checkbox" name="index[]" value="40"></td>
+                    <td data-label="Title"><img src="windmill.jpg" alt="The Windmill at Wijk bij Duurstede"> The Windmill at Wijk bij Duurstede</td>
+                    <td data-label="Artist">Jacob van Ruisdael</td>
+                    <td data-label="Year">c. 1670</td>
+                    <td data-label="Genre">Dutch Golden Age</td>
+                    <td data-label="Actions">
+                        <button type="button" aria-label="Edit">✏️</button>
+                        <button type="button" aria-label="Archive">📦</button>
+                        <button type="button" aria-label="Delete">🗑️</button>
+                    </td>
+                </tr>
+                <tr>
+                    <td><input type="checkbox" name="index[]" value="50"></td>
+                    <td data-label="Title"><img src="morning-ride.jpg" alt="Morning Ride Along the Beach"> Morning Ride Along the Beach</td>
+                    <td data-label="Artist">Anton Mauve</td>
+                    <td data-label="Year">1876</td>
+                    <td data-label="Genre">Realism</td>
+                    <td data-label="Actions">
+                        <button type="button" aria-label="Edit">✏️</button>
+                        <button type="button" aria-label="Archive">📦</button>
+                        <button type="button" aria-label="Delete">🗑️</button>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </form>
+</body>
+
+</html>
