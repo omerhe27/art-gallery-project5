@@ -300,3 +300,13 @@ tbody button:hover {
         aspect-ratio: 1 / 1;
     }
 }
+/* Project 5: navigation, alerts, session bar and modal */
+[hidden] { display: none !important; }
+.top-nav, .page-title, .alert, .session-bar { max-width: 900px; margin: 12px auto; padding: 12px; }
+.top-nav, .page-title { background: var(--color-primary-1-700); color: #fff; }
+.top-nav a { color: #fff; margin-right: 16px; }
+.alert { background: var(--color-support-4-100); color: var(--color-support-4-900); }
+.session-bar { background: var(--color-support-3-100); color: var(--color-support-3-900); }
+.modal-overlay { position: fixed; inset: 0; background: rgba(0,0,0,.6); display: flex; align-items: center; justify-content: center; z-index: 10; }
+.modal-box { background: #fff; color: var(--color-neutral-900); padding: 16px; width: min(90%, 480px); max-height: 90vh; overflow: auto; text-align: center; }
+.modal-box img { max-width: 100%; max-height: 55vh; }
